@@ -15,6 +15,11 @@ Patch0:		libvisual-0.4.0-fix-str-fmt.patch
 Patch1:		libvisual-0.4.0-better-altivec-detection.patch
 Patch2:		libvisual-0.4.0-inlinedefineconflict.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 Libvisual is a library that acts as a middle layer between
 applications that want audio visualisation and audio visualisation
