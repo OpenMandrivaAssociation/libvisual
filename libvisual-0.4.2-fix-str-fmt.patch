@@ -1,0 +1,15 @@
+--- a/libvisual/lv_plugin.c	2023-03-20 03:04:17.000000000 +0100
++++ b/libvisual/lv_plugin.c	2026-08-02 21:44:01.629355598 +0200
+@@ -442,10 +442,12 @@
+ 				
+ 				visual_list_add (list, ref);
+ 			} else if (ret != FALSE) {
++				/* Format string: pass "%s" so visual_error_to_string is not used as fmt */
+ 				visual_log (VISUAL_LOG_WARNING, "%s", visual_error_to_string (ret));
+ 			}
+ 		}
+ 		else if (ret != FALSE) { /* FIXME XXX TODO, patch frmo duilio check how this works */
++			/* Format string: pass "%s" so visual_error_to_string is not used as fmt */
+ 			visual_log (VISUAL_LOG_WARNING, "%s", visual_error_to_string (ret));
+ 		}
+ 	}

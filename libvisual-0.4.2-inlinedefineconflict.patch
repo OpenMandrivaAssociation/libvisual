@@ -1,6 +1,5 @@
-diff -ru libvisual-0.4.0.orig/libvisual/lv_cache.c libvisual-0.4.0/libvisual/lv_cache.c
---- libvisual-0.4.0.orig/libvisual/lv_cache.c	2009-03-07 17:17:38.000000000 +0000
-+++ libvisual-0.4.0/libvisual/lv_cache.c	2009-03-07 17:25:26.000000000 +0000
+--- a/libvisual/lv_cache.c	2023-03-20 03:04:17.000000000 +0100
++++ b/libvisual/lv_cache.c	2026-08-02 21:44:01.705233291 +0200
 @@ -32,7 +32,7 @@
  static int cache_dtor (VisObject *object);
  static int cache_remove_list_entry (VisCache *cache, VisListEntry **le);
@@ -19,14 +18,12 @@ diff -ru libvisual-0.4.0.orig/libvisual/lv_cache.c libvisual-0.4.0/libvisual/lv_
  {
  	VisCacheEntry *centry;
  
-diff -ru libvisual-0.4.0.orig/libvisual/lv_defines.h libvisual-0.4.0/libvisual/lv_defines.h
---- libvisual-0.4.0.orig/libvisual/lv_defines.h	2009-03-07 17:17:38.000000000 +0000
-+++ libvisual-0.4.0/libvisual/lv_defines.h	2009-03-07 17:24:17.000000000 +0000
-@@ -63,13 +63,13 @@
+--- a/libvisual/lv_defines.h	2023-03-20 03:04:17.000000000 +0100
++++ b/libvisual/lv_defines.h	2026-08-02 21:44:01.705089339 +0200
+@@ -63,12 +63,13 @@
  
  /* Compiler specific optimalization macros */
  #if __GNUC__ >= 3
--# define inline			inline __attribute__ ((always_inline))
 +# define lv_inline		inline __attribute__ ((always_inline))
  # define __malloc		__attribute__ ((malloc))
  # define __packed		__attribute__ ((packed))
@@ -38,9 +35,8 @@ diff -ru libvisual-0.4.0.orig/libvisual/lv_defines.h libvisual-0.4.0/libvisual/l
  # define __malloc		/* no malloc */
  # define __packed		/* no packed */
  # define VIS_LIKELY(x)		(x)
-diff -ru libvisual-0.4.0.orig/libvisual/lv_time.h libvisual-0.4.0/libvisual/lv_time.h
---- libvisual-0.4.0.orig/libvisual/lv_time.h	2009-03-07 17:17:38.000000000 +0000
-+++ libvisual-0.4.0/libvisual/lv_time.h	2009-03-07 17:25:15.000000000 +0000
+--- a/libvisual/lv_time.h	2023-03-20 03:04:17.000000000 +0100
++++ b/libvisual/lv_time.h	2026-08-02 21:44:01.705330262 +0200
 @@ -101,7 +101,7 @@
   *
   * @return Nothing.

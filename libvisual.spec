@@ -5,15 +5,15 @@
 
 Summary:	Audio visualisation framework
 Name:		libvisual
-Version:	0.4.0
-Release:	24
+Version:	0.4.2
+Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://localhost.nl/~synap/libvisual
 Source0:	%{name}-%{version}.tar.bz2
-Patch0:		libvisual-0.4.0-fix-str-fmt.patch
-Patch1:		libvisual-0.4.0-better-altivec-detection.patch
-Patch2:		libvisual-0.4.0-inlinedefineconflict.patch
+Patch0:		libvisual-0.4.2-fix-str-fmt.patch
+Patch1:		libvisual-0.4.2-better-altivec-detection.patch
+Patch2:		libvisual-0.4.2-inlinedefineconflict.patch
 
 BuildRequires:	autoconf
 BuildRequires:	automake

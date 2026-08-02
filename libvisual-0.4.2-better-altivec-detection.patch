@@ -1,0 +1,10 @@
+--- a/libvisual/lv_cpu.c	2023-03-20 03:04:17.000000000 +0100
++++ b/libvisual/lv_cpu.c	2026-08-02 21:44:01.666452393 +0200
+@@ -166,6 +166,7 @@
+ 		if (has_vu != 0)
+ 			__lv_cpu_caps.hasAltiVec = 1;
+ #elif defined (VISUAL_OS_LINUX)
++	/* Prefer /proc auxv over SIGILL probe for AltiVec on Linux PPC */
+ 	static int available = -1;
+ 	int new_avail = 0;
+ 	char fname[64];
