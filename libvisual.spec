@@ -9,7 +9,7 @@ Version:	0.4.2
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://localhost.nl/~synap/libvisual
+Url:		http://libvisual.org
 Source0:	%{name}-%{version}.tar.bz2
 Patch0:		libvisual-0.4.2-fix-str-fmt.patch
 Patch1:		libvisual-0.4.2-better-altivec-detection.patch
